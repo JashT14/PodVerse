@@ -765,7 +765,6 @@ app.get('/api/tts-audio/:id', optionalVerifyToken, async (req, res) => {
         return res.status(403).json({ error: "Audio not publicly accessible" });
       }
       // If chat exists, we allow streaming because user got the share link
-      // (Optionally, you could add a chat.isPublic field to confirm it's truly shared)
     }
 
     // -- Range / streaming logic remains the same below --
